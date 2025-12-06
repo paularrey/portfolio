@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    
+    .navbar {
+      background: #333;
+      color: #fff;
+      display: flex;
+      justify-content: flex-end;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+    }
+
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    .navbar a:hover {
+      color: #f39c12;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: #444;
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+    }
+
+    /* Sections */
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    /* Skills */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .skills-card {
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 8px;
+      width: 300px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .skills-card h3 {
+      margin-top: 0;
+    }
+
+
+
+    /* Projects */
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .project-card {
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 8px;
+      width: 300px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .project-card h3 {
+      margin-top: 0;
+    }
+
+    /* Contact */
+    .contact {
+      text-align: center;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .contact a:hover {
+      background: #f39c12;
+    }
+     .btn{
+      background-color: #333;
+      border-radius: 10px;
+      margin-top: 5px;
+      font-size: larger;
+      color: #fff;
+     }
+
+    .btn:hover {
+         transition: 1s;
+         background-color: #f4f4f4;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Hi, I'm Paul Arrey Agbor</h1>
+    <p>Upcoming Web Developer | Designer | Creator</p>
+  </div>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Welcome to my portfolio! I am passionate about building modern, responsive websites and applications.
+      I enjoy solving problems, learning new technologies, and creating digital experiences that make an impact.
+    </p>
+  </section>
+  
+   <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="skills-card">
+        <img src="html.png" alt="logo" width="120" height="100" style="margin-right:50px">
+        <img src="css.png" alt="logo" width="120" height="100">
+
+      </div>
+    </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>My first Project</h3>
+        <p>A webpage for laundry services, where inovation excites</p>
+        <center><button class="btn"><a href="home.html">Click here</a></button></center>
+      </div>
+      
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact">
+      <a href="mailto:paulmichaelomega@gmail.com?subject=Portfolio Inquiry">Email Me</a>
+      <a href="https://www.linkedin.com/in/yourprofile" target="_blank">WhatsApp</a>
+     
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Paul Arrey Agbor. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

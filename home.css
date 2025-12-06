@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background-color: palevioletred;
+  color: white;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+nav a:hover {
+  color: #3498db;
+  transition: 0s;
+
+}
+
+.hero {
+  background: url('laundry-hero.jpg') center/cover no-repeat;
+  padding: 64px 32px;
+  text-align: center;
+  color: white;
+  background-color: #9034db;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  background-color: purple;
+  color: white;
+  padding: 10px 24px;
+  border-radius: 50px;
+}
+
+.services {
+  padding: 32px;
+  text-align: center;
+}
+
+.service-list {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.service-item {
+  background-color: #e73cae;
+  color: #f9f9f9;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 2px 2px 5px 5px sandybrown;
+  width: 250px;
+}
+
+footer {
+  background-color: violet;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  margin-top: 32px;
+}

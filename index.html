@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Futuristic Portfolio</title>
+  <style>
+    :root {
+      --bg: #0d0f14;
+      --card: #11131a;
+      --accent: #6a5acd;
+      --accent2: #00e0ff;
+      --text: #e5e7eb;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.03);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--accent2);
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+
+    .skills {
+      margin: 60px auto;
+      max-width: 1100px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px 0;
+      color: var(--accent2);
+      font-size: 18px;
+    }
+
+    .btn{
+      background-color: rgb(230, 110, 230);
+      border-radius: 10px;
+      margin-top: 5px;
+      font-size: larger;
+      color: #fff;
+     }
+
+    .btn:hover {
+         transition: 1s;
+         background-color: #f4f4f4;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      background: #333;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .contact a:hover {
+      background: #f39c12;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 30px;
+      opacity: 0.7;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Projects</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hi, i'm Paul Arrey Agbor</h2>
+    <p>Building elegant, modern, futuristic experiences with clean and pure HTML and CSS.</p>
+  </section>
+
+  <section class="skills">
+    <div class="card">
+      <img src="css.png" alt="logo" width="120" height="200">
+     
+      <h3>Skill 1</h3>
+      <p>A modern clean layout showcasing a futuristic feel using pure CSS.</p>
+    </div>
+
+    <div class="card">
+      <img src="html.png" alt="logo" width="120" height="200">
+      <h3>Skill 2</h3>
+      <p>Sleek and minimal UI crafted to be visually engaging and functional with HTML.</p>
+    </div> <br>
+
+    <section class="hero">
+    <h2>My Project</h2>
+    <p>A Website for laundry services, where demands can be made.</p>
+  </section> 
+
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="Project Preview" />
+      <center><button class="btn"><a href="home.html">Click here</a></button></center>
+    </div>
+  </section>
+
+   <section id="contact">
+    <center><h2>Contact Me</h2></center>
+    <div class="contact">
+      <a href="mailto:paulmichaelomega@gmail.com?subject=Portfolio Inquiry">Email Me</a>
+      <a href="#" target="_blank">WhatsApp</a>
+     
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    © 2025 Paul Arrey Agbor, all rights reserved.
+  </footer>
+</body>
+</html>
